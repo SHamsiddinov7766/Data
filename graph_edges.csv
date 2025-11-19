@@ -1,0 +1,239 @@
+source,target,source_label,target_label
+Uzbekiston,AndijonViloyati,O'zbekiston,Andijon viloyati
+Uzbekiston,BuxoroViloyati,O'zbekiston,Buxoro viloyati
+Uzbekiston,JizzaxViloyati,O'zbekiston,Jizzax viloyati
+Uzbekiston,QashqadaryoViloyati,O'zbekiston,Qashqadaryo viloyati
+Uzbekiston,NavoiyViloyati,O'zbekiston,Navoiy viloyati
+Uzbekiston,NamanganViloyati,O'zbekiston,Namangan viloyati
+Uzbekiston,SamarqandViloyati,O'zbekiston,Samarqand viloyati
+Uzbekiston,SurxondaryoViloyati,O'zbekiston,Surxondaryo viloyati
+Uzbekiston,SirdaryoViloyati,O'zbekiston,Sirdaryo viloyati
+Uzbekiston,ToshkentViloyati,O'zbekiston,Toshkent viloyati
+Uzbekiston,FargonaViloyati,O'zbekiston,Farg'ona viloyati
+Uzbekiston,XorazmViloyati,O'zbekiston,Xorazm viloyati
+Uzbekiston,QoraqalpogistonRespublikasi,O'zbekiston,Qoraqalpog'iston Respublikasi
+AndijonViloyati,AndijonTumani,Andijon viloyati,Andijon
+AndijonViloyati,AsakaTumani,Andijon viloyati,Asaka
+AndijonViloyati,BaliqchiTumani,Andijon viloyati,Baliqchi
+AndijonViloyati,Bostontumani,Andijon viloyati,Bo'ston
+AndijonViloyati,BuloqboshiTumani,Andijon viloyati,Buloqboshi
+AndijonViloyati,IzboskanTumani,Andijon viloyati,Izboskan
+AndijonViloyati,UlugnorTumani,Andijon viloyati,Ulug'nor
+AndijonViloyati,MarhamatTumani,Andijon viloyati,Marhamat
+AndijonViloyati,OltinkolTumani,Andijon viloyati,Oltinko'l
+AndijonViloyati,PaxtaobodTumani,Andijon viloyati,Paxtaobod
+AndijonViloyati,QorgontepaTumani,Andijon viloyati,Qo'rg'ontepa
+AndijonViloyati,ShahrixonTumani,Andijon viloyati,Shahrixon
+AndijonViloyati,XojaobodTumani,Andijon viloyati,Xo'jaobod
+AndijonViloyati,JalaquduqTumani,Andijon viloyati,Jalaquduq
+AndijonViloyati,QoqonTumani,Andijon viloyati,Qo'qon
+AndijonViloyati,HodjaobodTumani,Andijon viloyati,Hodjaobod
+AndijonViloyati,Zamonaviy,Andijon viloyati,Zamonaviy
+AndijonTumani,Zamonaviy,Andijon,Zamonaviy
+QoqonTumani,Tarixiy,Qo'qon,Tarixiy
+BuxoroViloyati,BuxoroTumani,Buxoro viloyati,Buxoro
+BuxoroViloyati,VobkentTumani,Buxoro viloyati,Vobkent
+BuxoroViloyati,GijduvonTumani,Buxoro viloyati,G'ijduvon
+BuxoroViloyati,JondorTumani,Buxoro viloyati,Jondor
+BuxoroViloyati,KogonTumani,Buxoro viloyati,Kogon
+BuxoroViloyati,OlotTumani,Buxoro viloyati,Olot
+BuxoroViloyati,PeshkuTumani,Buxoro viloyati,Peshku
+BuxoroViloyati,RomitanTumani,Buxoro viloyati,Romitan
+BuxoroViloyati,ShofirkonTumani,Buxoro viloyati,Shofirkon
+BuxoroViloyati,QorakolTumani,Buxoro viloyati,Qorako'l
+BuxoroViloyati,QorovulbozorTumani,Buxoro viloyati,Qorovulbozor
+BuxoroViloyati,Tarixiy,Buxoro viloyati,Tarixiy
+BuxoroViloyati,Turistik,Buxoro viloyati,Turistik
+BuxoroTumani,Tarixiy,Buxoro,Tarixiy
+BuxoroTumani,Turistik,Buxoro,Turistik
+GijduvonTumani,Tarixiy,G'ijduvon,Tarixiy
+KogonTumani,Tarixiy,Kogon,Tarixiy
+RomitanTumani,Tarixiy,Romitan,Tarixiy
+JizzaxViloyati,ArnasoyTumani,Jizzax viloyati,Arnasoy
+JizzaxViloyati,BaxmalTumani,Jizzax viloyati,Baxmal
+JizzaxViloyati,GallaorolTumani,Jizzax viloyati,G'allaorol
+JizzaxViloyati,DostlikTumani,Jizzax viloyati,Do'stlik
+JizzaxViloyati,SharofRashidovTumani,Jizzax viloyati,Sharof Rashidov
+JizzaxViloyati,ZarbdorTumani,Jizzax viloyati,Zarbdor
+JizzaxViloyati,ZominTumani,Jizzax viloyati,Zomin
+JizzaxViloyati,MirzacholTumani,Jizzax viloyati,Mirzacho'l
+JizzaxViloyati,ForishTumani,Jizzax viloyati,Forish
+JizzaxViloyati,PaxtakorTumani,Jizzax viloyati,Paxtakor
+JizzaxViloyati,YangiobodTumani,Jizzax viloyati,Yangiobod
+JizzaxViloyati,Zamonaviy,Jizzax viloyati,Zamonaviy
+ZominTumani,Turistik,Zomin,Turistik
+ForishTumani,Turistik,Forish,Turistik
+QashqadaryoViloyati,QarshiTumani,Qashqadaryo viloyati,Qarshi
+QashqadaryoViloyati,DehqonobodTumani,Qashqadaryo viloyati,Dehqonobod
+QashqadaryoViloyati,KasbiTumani,Qashqadaryo viloyati,Kasbi
+QashqadaryoViloyati,KitobTumani,Qashqadaryo viloyati,Kitob
+QashqadaryoViloyati,KosonTumani,Qashqadaryo viloyati,Koson
+QashqadaryoViloyati,KamashiTumani,Qashqadaryo viloyati,Kamashi
+QashqadaryoViloyati,MirishkorTumani,Qashqadaryo viloyati,Mirishkor
+QashqadaryoViloyati,MuborakTumani,Qashqadaryo viloyati,Muborak
+QashqadaryoViloyati,NishonTumani,Qashqadaryo viloyati,Nishon
+QashqadaryoViloyati,ChiroqchiTumani,Qashqadaryo viloyati,Chiroqchi
+QashqadaryoViloyati,ShahrisabzTumani,Qashqadaryo viloyati,Shahrisabz
+QashqadaryoViloyati,YakkabogTumani,Qashqadaryo viloyati,Yakkabog'
+QashqadaryoViloyati,GuzorTumani,Qashqadaryo viloyati,Guzor
+QashqadaryoViloyati,QamashiTumani,Qashqadaryo viloyati,Qamashi
+QashqadaryoViloyati,Tarixiy,Qashqadaryo viloyati,Tarixiy
+QashqadaryoViloyati,Turistik,Qashqadaryo viloyati,Turistik
+QarshiTumani,Tarixiy,Qarshi,Tarixiy
+KitobTumani,Turistik,Kitob,Turistik
+ShahrisabzTumani,Tarixiy,Shahrisabz,Tarixiy
+ShahrisabzTumani,Turistik,Shahrisabz,Turistik
+NavoiyViloyati,NavoiyTumani,Navoiy viloyati,Navoiy
+NavoiyViloyati,KonimexTumani,Navoiy viloyati,Konimex
+NavoiyViloyati,KarmanaTumani,Navoiy viloyati,Karmana
+NavoiyViloyati,QiziltepaTumani,Navoiy viloyati,Qiziltepa
+NavoiyViloyati,XatirchiTumani,Navoiy viloyati,Xatirchi
+NavoiyViloyati,NavbahorTumani,Navoiy viloyati,Navbahor
+NavoiyViloyati,UchquduqTumani,Navoiy viloyati,Uchquduq
+NavoiyViloyati,TomdibuloqTumani,Navoiy viloyati,Tomdibuloq
+NavoiyViloyati,Zamonaviy,Navoiy viloyati,Zamonaviy
+NavoiyTumani,Zamonaviy,Navoiy,Zamonaviy
+KarmanaTumani,Tarixiy,Karmana,Tarixiy
+NamanganViloyati,NamanganTumani,Namangan viloyati,Namangan
+NamanganViloyati,PopTumani,Namangan viloyati,Pop
+NamanganViloyati,UychiTumani,Namangan viloyati,Uychi
+NamanganViloyati,UchqorgonTumani,Namangan viloyati,Uchqo'rg'on
+NamanganViloyati,ChustTumani,Namangan viloyati,Chust
+NamanganViloyati,ChortoqTumani,Namangan viloyati,Chortoq
+NamanganViloyati,KosonsoyTumani,Namangan viloyati,Kosonsoy
+NamanganViloyati,YangiqorgonTumani,Namangan viloyati,Yangiqo'rg'on
+NamanganViloyati,MingbuloqTumani,Namangan viloyati,Mingbuloq
+NamanganViloyati,ToraqorgonTumani,Namangan viloyati,To'raqo'rg'on
+NamanganViloyati,DavlatobodTumani,Namangan viloyati,Davlatobod
+NamanganViloyati,Zamonaviy,Namangan viloyati,Zamonaviy
+NamanganTumani,Zamonaviy,Namangan,Zamonaviy
+ChustTumani,Tarixiy,Chust,Tarixiy
+ChortoqTumani,Turistik,Chortoq,Turistik
+SamarqandViloyati,SamarqandTumani,Samarqand viloyati,Samarqand
+SamarqandViloyati,BulungurTumani,Samarqand viloyati,Bulung'ur
+SamarqandViloyati,IshtixonTumani,Samarqand viloyati,Ishtixon
+SamarqandViloyati,KattaqorgonTumani,Samarqand viloyati,Kattaqo'rg'on
+SamarqandViloyati,NarpayTumani,Samarqand viloyati,Narpay
+SamarqandViloyati,NurobodTumani,Samarqand viloyati,Nurobod
+SamarqandViloyati,OqdaryoTumani,Samarqand viloyati,Oqdaryo
+SamarqandViloyati,PayariqTumani,Samarqand viloyati,Payariq
+SamarqandViloyati,PastdargomTumani,Samarqand viloyati,Pastdarg'om
+SamarqandViloyati,PashxurtTumani,Samarqand viloyati,Paşxurt
+SamarqandViloyati,ToyloqTumani,Samarqand viloyati,Toyloq
+SamarqandViloyati,UrgutTumani,Samarqand viloyati,Urgut
+SamarqandViloyati,JomboyTumani,Samarqand viloyati,Jomboy
+SamarqandViloyati,QoshrabotTumani,Samarqand viloyati,Qo'shrabot
+SamarqandViloyati,Tarixiy,Samarqand viloyati,Tarixiy
+SamarqandViloyati,Turistik,Samarqand viloyati,Turistik
+SamarqandTumani,Tarixiy,Samarqand,Tarixiy
+SamarqandTumani,Turistik,Samarqand,Turistik
+IshtixonTumani,Tarixiy,Ishtixon,Tarixiy
+PayariqTumani,Tarixiy,Payariq,Tarixiy
+UrgutTumani,Tarixiy,Urgut,Tarixiy
+UrgutTumani,Turistik,Urgut,Turistik
+SurxondaryoViloyati,TermizTumani,Surxondaryo viloyati,Termiz
+SurxondaryoViloyati,AngorTumani,Surxondaryo viloyati,Angor
+SurxondaryoViloyati,BoysunTumani,Surxondaryo viloyati,Boysun
+SurxondaryoViloyati,DenovTumani,Surxondaryo viloyati,Denov
+SurxondaryoViloyati,JarqorgonTumani,Surxondaryo viloyati,Jarqo'rg'on
+SurxondaryoViloyati,KizirikTumani,Surxondaryo viloyati,Kizirik
+SurxondaryoViloyati,MuzrabotTumani,Surxondaryo viloyati,Muzrabot
+SurxondaryoViloyati,OltinsoyTumani,Surxondaryo viloyati,Oltinsoy
+SurxondaryoViloyati,SariosiyoTumani,Surxondaryo viloyati,Sariosiyo
+SurxondaryoViloyati,UzunTumani,Surxondaryo viloyati,Uzun
+SurxondaryoViloyati,SherobodTumani,Surxondaryo viloyati,Sherobod
+SurxondaryoViloyati,ShorchiTumani,Surxondaryo viloyati,Sho'rchi
+SurxondaryoViloyati,QumqorgonTumani,Surxondaryo viloyati,Qumqo'rg'on
+SurxondaryoViloyati,BandixonTumani,Surxondaryo viloyati,Bandixon
+SurxondaryoViloyati,Turistik,Surxondaryo viloyati,Turistik
+SurxondaryoViloyati,Tarixiy,Surxondaryo viloyati,Tarixiy
+TermizTumani,Tarixiy,Termiz,Tarixiy
+BoysunTumani,Turistik,Boysun,Turistik
+BoysunTumani,Tarixiy,Boysun,Tarixiy
+DenovTumani,Turistik,Denov,Turistik
+SirdaryoViloyati,GulistonTumani,Sirdaryo viloyati,Guliston
+SirdaryoViloyati,SayxunobodTumani,Sirdaryo viloyati,Sayxunobod
+SirdaryoViloyati,SirdaryoTumani,Sirdaryo viloyati,Sirdaryo
+SirdaryoViloyati,OqoltinTumani,Sirdaryo viloyati,Oqoltin
+SirdaryoViloyati,XovosTumani,Sirdaryo viloyati,Xovos
+SirdaryoViloyati,MirzaobodTumani,Sirdaryo viloyati,Mirzaobod
+SirdaryoViloyati,SardobaTumani,Sirdaryo viloyati,Sardoba
+SirdaryoViloyati,BoyovutTumani,Sirdaryo viloyati,Boyovut
+SirdaryoViloyati,Zamonaviy,Sirdaryo viloyati,Zamonaviy
+GulistonTumani,Zamonaviy,Guliston,Zamonaviy
+SardobaTumani,Zamonaviy,Sardoba,Zamonaviy
+ToshkentViloyati,BekobodTumani,Toshkent viloyati,Bekobod
+ToshkentViloyati,BostonliqTumani,Toshkent viloyati,Bo'stonliq
+ToshkentViloyati,BokaTumani,Toshkent viloyati,Bo'ka
+ToshkentViloyati,ZangiotaTumani,Toshkent viloyati,Zangiota
+ToshkentViloyati,QibrayTumani,Toshkent viloyati,Qibray
+ToshkentViloyati,OhangaronTumani,Toshkent viloyati,Ohangaron
+ToshkentViloyati,OqqorgonTumani,Toshkent viloyati,Oqqo'rg'on
+ToshkentViloyati,ParkentTumani,Toshkent viloyati,Parkent
+ToshkentViloyati,PskentTumani,Toshkent viloyati,Pskent
+ToshkentViloyati,ChinozTumani,Toshkent viloyati,Chinoz
+ToshkentViloyati,YuqorichirchiqTumani,Toshkent viloyati,Yuqorichirchiq
+ToshkentViloyati,YangiyolTumani,Toshkent viloyati,Yangiyo'l
+ToshkentViloyati,OrtachirchiqTumani,Toshkent viloyati,O'rtachirchiq
+ToshkentViloyati,QuyichirchiqTumani,Toshkent viloyati,Quyichirchiq
+ToshkentViloyati,UchtepaTumani,Toshkent viloyati,Uchtepa
+ToshkentViloyati,Zamonaviy,Toshkent viloyati,Zamonaviy
+BekobodTumani,Zamonaviy,Bekobod,Zamonaviy
+BostonliqTumani,Turistik,Bo'stonliq,Turistik
+ZangiotaTumani,Zamonaviy,Zangiota,Zamonaviy
+QibrayTumani,Zamonaviy,Qibray,Zamonaviy
+ParkentTumani,Turistik,Parkent,Turistik
+FargonaViloyati,FargonaTumani,Farg'ona viloyati,Farg'ona
+FargonaViloyati,BeshariqTumani,Farg'ona viloyati,Beshariq
+FargonaViloyati,BogdodTumani,Farg'ona viloyati,Bog'dod
+FargonaViloyati,BuvaydaTumani,Farg'ona viloyati,Buvayda
+FargonaViloyati,DangaraTumani,Farg'ona viloyati,Dang'ara
+FargonaViloyati,YozyovonTumani,Farg'ona viloyati,Yozyovon
+FargonaViloyati,QuvaTumani,Farg'ona viloyati,Quva
+FargonaViloyati,OltiariqTumani,Farg'ona viloyati,Oltiariq
+FargonaViloyati,RishtonTumani,Farg'ona viloyati,Rishton
+FargonaViloyati,SoxTumani,Farg'ona viloyati,So'x
+FargonaViloyati,ToshloqTumani,Farg'ona viloyati,Toshloq
+FargonaViloyati,UchkuprikTumani,Farg'ona viloyati,Uchkuprik
+FargonaViloyati,FurqatTumani,Farg'ona viloyati,Furqat
+FargonaViloyati,Zamonaviy,Farg'ona viloyati,Zamonaviy
+FargonaTumani,Zamonaviy,Farg'ona,Zamonaviy
+RishtonTumani,Tarixiy,Rishton,Tarixiy
+SoxTumani,Turistik,So'x,Turistik
+XorazmViloyati,UrganchTumani,Xorazm viloyati,Urganch
+XorazmViloyati,BogotTumani,Xorazm viloyati,Bog'ot
+XorazmViloyati,GurlanTumani,Xorazm viloyati,Gurlan
+XorazmViloyati,XivaTumani,Xorazm viloyati,Xiva
+XorazmViloyati,XonqaTumani,Xorazm viloyati,Xonqa
+XorazmViloyati,HazoraspTumani,Xorazm viloyati,Hazorasp
+XorazmViloyati,YangiariqTumani,Xorazm viloyati,Yangiariq
+XorazmViloyati,YangibozorTumani,Xorazm viloyati,Yangibozor
+XorazmViloyati,QoshkopirTumani,Xorazm viloyati,Qo'shko'pir
+XorazmViloyati,ShovotTumani,Xorazm viloyati,Shovot
+XorazmViloyati,TuproqqalaTumani,Xorazm viloyati,Tuproqqal'a
+XorazmViloyati,Tarixiy,Xorazm viloyati,Tarixiy
+XorazmViloyati,Turistik,Xorazm viloyati,Turistik
+UrganchTumani,Zamonaviy,Urganch,Zamonaviy
+XivaTumani,Tarixiy,Xiva,Tarixiy
+XivaTumani,Turistik,Xiva,Turistik
+HazoraspTumani,Tarixiy,Hazorasp,Tarixiy
+QoraqalpogistonRespublikasi,AmudaryoTumani,Qoraqalpog'iston Respublikasi,Amudaryo
+QoraqalpogistonRespublikasi,BeruniyTumani,Qoraqalpog'iston Respublikasi,Beruniy
+QoraqalpogistonRespublikasi,KegeyliTumani,Qoraqalpog'iston Respublikasi,Kegeyli
+QoraqalpogistonRespublikasi,QongirotTumani,Qoraqalpog'iston Respublikasi,Qo'ng'irot
+QoraqalpogistonRespublikasi,QanlikolTumani,Qoraqalpog'iston Respublikasi,Qanliko'l
+QoraqalpogistonRespublikasi,QoraozakTumani,Qoraqalpog'iston Respublikasi,Qorao'zak
+QoraqalpogistonRespublikasi,KungradTumani,Qoraqalpog'iston Respublikasi,Kungrad
+QoraqalpogistonRespublikasi,MuynaqTumani,Qoraqalpog'iston Respublikasi,Muynaq
+QoraqalpogistonRespublikasi,NukusTumani,Qoraqalpog'iston Respublikasi,Nukus
+QoraqalpogistonRespublikasi,TaxiatoshTumani,Qoraqalpog'iston Respublikasi,Taxiatosh
+QoraqalpogistonRespublikasi,TaxtakopirTumani,Qoraqalpog'iston Respublikasi,Taxtako'pir
+QoraqalpogistonRespublikasi,TortkolTumani,Qoraqalpog'iston Respublikasi,To'rtko'l
+QoraqalpogistonRespublikasi,XojayliTumani,Qoraqalpog'iston Respublikasi,Xo'jayli
+QoraqalpogistonRespublikasi,ChimboyTumani,Qoraqalpog'iston Respublikasi,Chimboy
+QoraqalpogistonRespublikasi,ShumanayTumani,Qoraqalpog'iston Respublikasi,Shumanay
+QoraqalpogistonRespublikasi,EllikqalaTumani,Qoraqalpog'iston Respublikasi,Ellikqal'a
+QoraqalpogistonRespublikasi,Zamonaviy,Qoraqalpog'iston Respublikasi,Zamonaviy
+BeruniyTumani,Tarixiy,Beruniy,Tarixiy
+MuynaqTumani,Turistik,Muynaq,Turistik
+NukusTumani,Zamonaviy,Nukus,Zamonaviy
